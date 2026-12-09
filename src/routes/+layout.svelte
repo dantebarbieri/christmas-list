@@ -1,10 +1,10 @@
 <script lang="ts">
-    import Header from './Header.svelte'
-    import './styles.css'
+	import Header from './Header.svelte';
+	import './styles.css';
 </script>
 
 <div>
-    <Header />
+	<Header />
 
 	<main>
 		<slot />
@@ -16,13 +16,13 @@
 </div>
 
 <style>
-    div {
-        display: flex;
+	div {
+		display: flex;
 		flex-direction: column;
 		min-height: 100vh;
-    }
+	}
 
-    main {
+	main {
 		flex: 1;
 		display: flex;
 		flex-direction: column;

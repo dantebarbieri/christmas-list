@@ -37,27 +37,25 @@
 				'SD Case'
 			]
 		},
-        {
-            name: 'Greedy',
-            items: [
-                'Money',
-                'Cars',
-                'Planes',
-                'Automobiles',
-                'Submersibles',
-                'The World',
-                'Energy',
-                'Light',
-                'Magic',
-                'The Universe'
-            ]
-        },
-        {
-            name: 'Mariah Carey',
-            items: [
-                'You'
-            ]
-        }
+		{
+			name: 'Greedy',
+			items: [
+				'Money',
+				'Cars',
+				'Planes',
+				'Automobiles',
+				'Submersibles',
+				'The World',
+				'Energy',
+				'Light',
+				'Magic',
+				'The Universe'
+			]
+		},
+		{
+			name: 'Mariah Carey',
+			items: ['You']
+		}
 	];
 </script>
 
@@ -67,18 +65,18 @@
 	at <a href="/list">List</a>.
 </p>
 <div>
-    {#each lists as list}
-        <ListCard {...list} />
-    {/each}
+	{#each lists as list}
+		<ListCard {...list} />
+	{/each}
 </div>
 
 <style>
-    div {
+	div {
 		--grid-columns: 1;
-        display: grid;
-        grid-template-columns: repeat(var(--grid-columns), 1fr);
-        gap: 1em;
-    }
+		display: grid;
+		grid-template-columns: repeat(var(--grid-columns), 1fr);
+		gap: 1em;
+	}
 
 	@media (min-width: 580px) and (max-width: 64rem) {
 		div {

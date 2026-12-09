@@ -1,8 +1,8 @@
-import { redirect } from "@sveltejs/kit"
-import type { PageServerLoad } from './$types'
+import { redirect } from '@sveltejs/kit';
+import type { PageServerLoad } from './$types';
 
-export const load: PageServerLoad = ( e ) => {
-    console.log(e)
+export const load: PageServerLoad = (e) => {
+	console.log(e);
 
-    throw redirect(303, '/')
-}
+	throw redirect(303, '/');
+};

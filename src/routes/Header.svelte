@@ -7,8 +7,8 @@
 	<div class="corner">
 		<a href="/" aria-label="Home">
 			<svg viewBox="0 0 20.833 20.833">
-                <path d={outer}/>
-            </svg>
+				<path d={outer} />
+			</svg>
 		</a>
 	</div>
 
@@ -17,7 +17,7 @@
 			<li aria-current={page.url.pathname === '/' ? 'page' : undefined}>
 				<a class="navlink" href="/">Home</a>
 			</li>
-            <li aria-current={page.url.pathname === '/list' ? 'page' : undefined}>
+			<li aria-current={page.url.pathname === '/list' ? 'page' : undefined}>
 				<a class="navlink" href="/list">My List</a>
 			</li>
 			<li aria-current={page.url.pathname === '/login' ? 'page' : undefined}>
@@ -26,7 +26,7 @@
 			<li aria-current={page.url.pathname === '/register' ? 'page' : undefined}>
 				<a class="navlink" href="/register">Register</a>
 			</li>
-            <li>
+			<li>
 				<a class="navlink" href="/logout">Logout</a>
 			</li>
 		</ul>
@@ -62,14 +62,14 @@
 		object-fit: contain;
 	}
 
-    path {
+	path {
 		vector-effect: non-scaling-stroke;
 		stroke-width: 2px;
 		/* stroke: var(--color-text); */
 		fill: var(--color-text);
 	}
 
-    path:hover {
+	path:hover {
 		fill: var(--color-theme-1);
 	}
 
@@ -127,7 +127,7 @@
 		left: calc(50% - var(--size));
 		border: var(--size) solid transparent;
 		border-top: var(--size) solid var(--color-theme-1);
-        pointer-events: none;
+		pointer-events: none;
 	}
 
 	nav a {
