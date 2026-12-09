@@ -16,6 +16,8 @@ npm create svelte@latest my-app
 
 ## Developing
 
+Requires Node.js 22.17 or later.
+
 Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
 
 ```bash
