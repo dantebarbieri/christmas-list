@@ -27,8 +27,8 @@
 					<li>{item}</li>
 				{/each}
 			</ul>
-			<div class="shadow shadow-top" aria-hidden="true" />
-			<div class="shadow shadow-bottom" aria-hidden="true" />
+			<div class="shadow shadow-top" aria-hidden="true"></div>
+			<div class="shadow shadow-bottom" aria-hidden="true"></div>
 		</section>
 	</article>
 </a>

@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { page } from '$app/stores';
+	import { page } from '$app/state';
 	import { outer } from './icon-path';
 </script>
 
 <header>
 	<div class="corner">
-		<a href="/">
+		<a href="/" aria-label="Home">
 			<svg viewBox="0 0 20.833 20.833">
                 <path d={outer}/>
             </svg>
@@ -14,16 +14,16 @@
 
 	<nav>
 		<ul>
-			<li aria-current={$page.url.pathname === '/' ? 'page' : undefined}>
+			<li aria-current={page.url.pathname === '/' ? 'page' : undefined}>
 				<a class="navlink" href="/">Home</a>
 			</li>
-            <li aria-current={$page.url.pathname === '/list' ? 'page' : undefined}>
+            <li aria-current={page.url.pathname === '/list' ? 'page' : undefined}>
 				<a class="navlink" href="/list">My List</a>
 			</li>
-			<li aria-current={$page.url.pathname === '/login' ? 'page' : undefined}>
+			<li aria-current={page.url.pathname === '/login' ? 'page' : undefined}>
 				<a class="navlink" href="/login">Login</a>
 			</li>
-			<li aria-current={$page.url.pathname === '/register' ? 'page' : undefined}>
+			<li aria-current={page.url.pathname === '/register' ? 'page' : undefined}>
 				<a class="navlink" href="/register">Register</a>
 			</li>
             <li>
